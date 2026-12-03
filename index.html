@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en-NG">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Jeremiah Shedrack — Cybersecurity Analyst, IT Operations Specialist, Simulation Operator & Engineering Technologist." />
+  <meta name="theme-color" content="#0b1120" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Jeremiah Shedrack | Cybersecurity &amp; IT Operations" />
+  <meta property="og:description" content="Explore Jeremiah Shedrack's experience in cybersecurity operations, IT infrastructure, simulation, and engineering." />
+  <meta name="twitter:card" content="summary" />
+  <title>Jeremiah Shedrack | Cybersecurity & IT Operations Portfolio</title>
+
+  <style>
+    :root {
+      --bg: #0b1120;
+      --bg-alt: #11192c;
+      --card: #162038;
+      --border: #253454;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --green: #22c55e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 5rem;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a,
+    button {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: 0.75rem;
+      left: 0.75rem;
+      z-index: 200;
+      padding: 0.65rem 1rem;
+      border-radius: 6px;
+      background: var(--accent);
+      color: var(--bg);
+      font-weight: 700;
+      transform: translateY(-160%);
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    /* Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(11, 17, 32, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 0;
+    }
+
+    .logo {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--text);
+      text-decoration: none;
+      letter-spacing: 1px;
+    }
+
+    .accent {
+      color: var(--accent);
+    }
+
+    nav {
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    .nav-cta {
+      padding: 0.45rem 1rem;
+      border: 1px solid var(--accent);
+      border-radius: 6px;
+      color: var(--accent) !important;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--text);
+      font-size: 1.5rem;
+      padding: 0.35rem 0.6rem;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 4.5rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      font-size: 2.75rem;
+      line-height: 1.15;
+      margin-bottom: 0.4rem;
+    }
+
+    .hero h2 {
+      font-size: 1.25rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 1.1rem;
+    }
+
+    .summary {
+      color: var(--muted);
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.35rem;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: all 0.2s;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0b1120;
+    }
+
+    .btn-primary:hover {
+      background: #7dd3fc;
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--card);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .quick-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Terminal Card */
+    .terminal-card {
+      background: #070b14;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .terminal-header {
+      background: #162038;
+      padding: 0.65rem 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+    }
+
+    .red { background: #ef4444; }
+    .yellow { background: #eab308; }
+    .green { background: #22c55e; }
+
+    .terminal-title {
+      margin-left: 0.5rem;
+      font-family: monospace;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .terminal-body {
+      padding: 1.25rem;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 0.88rem;
+    }
+
+    .prompt {
+      color: var(--accent);
+      font-weight: bold;
+    }
+
+    .output {
+      color: #cbd5e1;
+      margin: 0.25rem 0 0.9rem 0;
+    }
+
+    .status-ok {
+      color: var(--green);
+      margin-bottom: 0;
+    }
+
+    /* Sections & Cards */
+    .section {
+      padding: 4rem 0;
+    }
+
+    .section-alt {
+      background: var(--bg-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-title {
+      font-size: 1.85rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-subtitle {
+      color: var(--muted);
+      margin-bottom: 2.25rem;
+    }
+
+    .pillars-grid,
+    .skills-grid,
+    .credentials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem;
+    }
+
+    .card-icon {
+      font-size: 1.6rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .card h3 {
+      font-size: 1.12rem;
+      margin-bottom: 0.6rem;
+      color: #f8fafc;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    /* Timeline */
+    .timeline {
+      border-left: 2px solid var(--accent);
+      padding-left: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.75rem;
+    }
+
+    .timeline-item {
+      position: relative;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.4rem 1.5rem;
+      scroll-margin-top: 5rem;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -2.22rem;
+      top: 1.5rem;
+      width: 12px;
+      height: 12px;
+      background: var(--accent);
+      border-radius: 50%;
+      border: 2px solid var(--bg);
+    }
+
+    .timeline-date {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 0.3rem;
+    }
+
+    .timeline-item h3 {
+      font-size: 1.15rem;
+    }
+
+    .timeline-item h4 {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .timeline-item ul {
+      padding-left: 1.2rem;
+      color: #cbd5e1;
+      font-size: 0.94rem;
+    }
+
+    .timeline-item li {
+      margin-bottom: 0.35rem;
+    }
+
+    /* Skills Filter */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .filter-btn {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: all 0.2s;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--accent);
+      color: #0b1120;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    .skill-card[hidden] {
+      display: none;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-top: 0.75rem;
+    }
+
+    .tag {
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      color: #e0f2fe;
+      padding: 0.35rem 0.7rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+    }
+
+    /* Credentials */
+    .clean-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      font-size: 0.94rem;
+      color: #cbd5e1;
+    }
+
+    .clean-list li {
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .clean-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .clean-list span {
+      color: var(--muted);
+    }
+
+    /* Contact & Footer */
+    .contact-box {
+      text-align: center;
+      max-width: 700px;
+    }
+
+    .contact-box p {
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .location-note {
+      font-size: 0.9rem;
+    }
+
+    .footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 820px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 2.15rem;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      nav {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--bg-alt);
+        padding: 1rem 5%;
+        border-bottom: 1px solid var(--border);
+      }
+
+      nav.open {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero {
+        padding: 3.25rem 0;
+      }
+
+      .hero h1 {
+        font-size: clamp(1.9rem, 9vw, 2.15rem);
+        overflow-wrap: anywhere;
+      }
+
+      .hero-actions,
+      .contact-links {
+        align-items: stretch;
+        flex-direction: column;
+      }
+
+      .hero-actions .btn,
+      .contact-links .btn {
+        text-align: center;
+      }
+
+      .timeline {
+        padding-left: 1.25rem;
+      }
+
+      .timeline-item::before {
+        left: -1.72rem;
+      }
+
+      .timeline-item {
+        padding: 1.15rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">JS<span class="accent">.SEC</span></a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-controls="navMenu" aria-expanded="false">&#9776;</button>
+      <nav id="navMenu" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="badge">CYBERSECURITY &bull; IT OPERATIONS &bull; ENGINEERING</p>
+        <h1>Jeremiah Shedrack</h1>
+        <h2>Computer Operator &amp; Cybersecurity Analyst</h2>
+        <p class="summary">
+          Computer Science undergraduate, IT operations specialist, and certified technical tradesperson with hands-on experience across systems and network administration, cybersecurity analysis, data analysis, simulation operations, and electrical/computer engineering installation.
+        </p>
+        <div class="hero-actions">
+          <a href="#experience" class="btn btn-primary">View Career Timeline</a>
+          <a href="mailto:Shedrackjeremiah9@gmail.com?subject=Request%20for%20CV" class="btn btn-outline">Request CV (PDF)</a>
+        </div>
+        <div class="quick-meta">
+          <span>&#128205; Kaduna State, Nigeria</span>
+          <span>&#128737; COREN &amp; NAEC Registered</span>
+        </div>
+      </div>
+
+      <aside class="terminal-card" aria-label="Profile summary">
+        <div class="terminal-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="terminal-title">jeremiah@ops-sec:~</span>
+        </div>
+        <div class="terminal-body">
+          <p><span class="prompt">$</span> whoami</p>
+          <p class="output">Jeremiah Shedrack — Computer Operator &amp; Cybersecurity Analyst</p>
+          <p><span class="prompt">$</span> cat current_posting.txt</p>
+          <p class="output">Office of the Chief of the Naval Staff (Jan 2026 – Present)</p>
+          <p><span class="prompt">$</span> ls certifications/</p>
+          <p class="output">Cyber_Warfare_Cert_2026 | COREN_2025 | NAEC_2025 | DELF_A1 | Trade_Tests_I-III</p>
+          <p><span class="prompt">$</span> status --system</p>
+          <p class="output status-ok">[OK] Operational Continuity &amp; Endpoint Security Active</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- About & Core Pillars -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">Operational Focus</h2>
+      <p class="section-subtitle">
+        Steady progression from entry-level operations to senior technical and analytical roles within high-accountability defense and training environments.
+      </p>
+      <div class="pillars-grid">
+        <div class="card">
+          <div class="card-icon">&#128274;</div>
+          <h3>Cybersecurity Monitoring</h3>
+          <p>Monitoring operational endpoints, networks, and access controls to detect anomalies, mitigate security risks, and support incident response.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">&#9881;</div>
+          <h3>Systems &amp; Network Admin</h3>
+          <p>Installing, configuring, upgrading, and maintaining hardware, software, and network infrastructure to sustain uninterrupted uptime.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">&#128202;</div>
+          <h3>Simulation &amp; Data Analysis</h3>
+          <p>Operating maritime warfare simulation workflows and analyzing operational and security datasets for accurate reporting and decision-making.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">&#9889;</div>
+          <h3>Computer &amp; Electrical Engineering</h3>
+          <p>Certified Trade Test (Levels I–III) practitioner in computer engineering and electrical installation, bridging physical infrastructure with IT systems.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Employment History -->
+  <section id="experience" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Employment History</h2>
+      <p class="section-subtitle">Chronological progression from July 2020 to Date.</p>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="timeline-date">January 2026 – Date</span>
+          <h3>Computer Operator &amp; Cybersecurity Analyst</h3>
+          <h4>Office of the Chief of the Naval Staff</h4>
+          <ul>
+            <li>Monitor systems, networks, and operational endpoints to detect anomalies, mitigate security risks, and strengthen cybersecurity posture.</li>
+            <li>Execute computer operations, system configurations, and access controls while maintaining service reliability.</li>
+            <li>Analyze operational and security data to support reporting, incident response, and informed decision-making.</li>
+          </ul>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-date">January 2025 – January 2026</span>
+          <h3>Chief Computer Operator &amp; Simulation Operator</h3>
+          <h4>Armed Forces Command and Staff College (Department of Maritime Warfare), Jaji, Kaduna State</h4>
+          <ul>
+            <li>Led day-to-day computer operations and simulation workflows supporting maritime warfare training and exercises.</li>
+            <li>Installed, configured, and maintained computer systems, networks, and user accounts and access permissions.</li>
+            <li>Monitored network and system health, resolved technical issues, and analyzed operational datasets to keep records accurate and current.</li>
+          </ul>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-date">April 2023 – January 2025</span>
+          <h3>Associate Computer Operator</h3>
+          <h4>Naval Outpost Onitsha, Anambra State</h4>
+          <ul>
+            <li>Troubleshot and resolved hardware, software, and network issues across local systems.</li>
+            <li>Installed, configured, and upgraded software, hardware components, and network setups to maintain uptime.</li>
+            <li>Provided ongoing technical support and system monitoring for personnel.</li>
+          </ul>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-date">January 2022 – April 2023</span>
+          <h3>Computer Operator</h3>
+          <h4>Nigerian Navy Institute of Technology, Ogorode, Sapele, Delta State</h4>
+          <ul>
+            <li>Analyzed operational data, responded to technical inquiries, and developed and maintained system documentation.</li>
+            <li>Monitored system performance, performed hardware/software installations and upgrades, and trained users on systems and networks.</li>
+          </ul>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-date">May 2021 – January 2022</span>
+          <h3>Computer Operator</h3>
+          <h4>Naval Outpost Onitsha, Anambra State</h4>
+          <ul>
+            <li>Maintained system performance, executed hardware/software installations and upgrades, and handled data processing and system documentation.</li>
+            <li>Assisted users with system inquiries and guided personnel on computer and network usage.</li>
+          </ul>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-date">February 2021 – May 2021</span>
+          <h3>Computer Operator</h3>
+          <h4>Nigerian Navy Ship Zaria, Warri, Delta State</h4>
+          <ul>
+            <li>Monitored system performance, installed and upgraded hardware and software, managed data processing, and supported user training.</li>
+          </ul>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-date">October 2020 – February 2021</span>
+          <h3>Computer Operator</h3>
+          <h4>Nigeria Navy Basic Training School, Onne, Rivers State</h4>
+          <ul>
+            <li>Performed routine system monitoring, hardware/software installations and upgrades, and user guidance on systems and networks.</li>
+          </ul>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-date">July 2020 – October 2020</span>
+          <h3>Entry-Level Computer Operator</h3>
+          <h4>Fleet Support Group (East), Calabar, Nigeria</h4>
+          <ul>
+            <li>Monitored system performance and carried out hardware and software installations and upgrades.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills & Languages -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title">Core Skills &amp; Languages</h2>
+      <div class="filter-bar" role="group" aria-label="Filter Skills">
+        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Domains</button>
+        <button class="filter-btn" type="button" data-filter="tech" aria-pressed="false">IT, Cybersecurity &amp; Engineering</button>
+        <button class="filter-btn" type="button" data-filter="data" aria-pressed="false">Data &amp; Analytical</button>
+        <button class="filter-btn" type="button" data-filter="ops" aria-pressed="false">Operational &amp; Leadership</button>
+      </div>
+
+      <div class="skills-grid">
+        <div class="card skill-card" data-category="tech">
+          <h3>IT, Cybersecurity &amp; Engineering</h3>
+          <div class="tag-list">
+            <span class="tag">Network &amp; System Administration</span>
+            <span class="tag">Cybersecurity Monitoring &amp; Analysis</span>
+            <span class="tag">Hardware/Software Troubleshooting &amp; Upgrades</span>
+            <span class="tag">Simulation Operations</span>
+            <span class="tag">Electrical Installation &amp; Equipment Setup</span>
+            <span class="tag">System Documentation</span>
+            <span class="tag">Access Management</span>
+          </div>
+        </div>
+
+        <div class="card skill-card" data-category="data">
+          <h3>Data &amp; Analytical</h3>
+          <div class="tag-list">
+            <span class="tag">Data Analysis</span>
+            <span class="tag">Performance Monitoring</span>
+            <span class="tag">Problem-Solving</span>
+            <span class="tag">Critical Thinking</span>
+            <span class="tag">Research</span>
+            <span class="tag">Decision-Making</span>
+          </div>
+        </div>
+
+        <div class="card skill-card" data-category="ops">
+          <h3>Operational &amp; Leadership</h3>
+          <div class="tag-list">
+            <span class="tag">Team Coordination</span>
+            <span class="tag">Supervisory Support</span>
+            <span class="tag">Risk Awareness</span>
+            <span class="tag">Reliability &amp; Continuity</span>
+          </div>
+        </div>
+
+        <div class="card skill-card" data-category="all">
+          <h3>Languages</h3>
+          <div class="tag-list">
+            <span class="tag">English</span>
+            <span class="tag">Hausa</span>
+            <span class="tag">French (DELF A1)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education, Memberships & Certifications -->
+  <section id="credentials" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Education, Memberships &amp; Certifications</h2>
+      <div class="credentials-grid">
+        <div class="card">
+          <h3>Education &amp; Professional Bodies</h3>
+          <ul class="clean-list">
+            <li>
+              <strong>B.Sc. in Computer Science (In View)</strong><br />
+              <span>National Open University of Nigeria (NOUN)</span>
+            </li>
+            <li>
+              <strong>Council for the Regulation of Engineering in Nigeria (COREN)</strong><br />
+              <span>2025</span>
+            </li>
+            <li>
+              <strong>Nigerian Association of Engineering Craftsmen (NAEC)</strong><br />
+              <span>Corporate Membership Certificate, 2025</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Courses &amp; Certifications</h3>
+          <ul class="clean-list">
+            <li><strong>Basic Cybersecurity Certificate</strong> — Nigerian Army Cyber Warfare School, 2026</li>
+            <li><strong>DELF A1 (French)</strong> — Alliance Fran&ccedil;aise, Kaduna, 2025</li>
+            <li><strong>Computer Appreciation 'Q' Course III</strong> — Nigerian Navy Computer Training School (QUORRA), Lagos, 2023</li>
+            <li><strong>Professional Training in Small Arms Drill &amp; Basic Naval Seamanship</strong> — Nigerian Navy Basic Training School, Onne, Rivers State, 2019</li>
+            <li><strong>Federal Ministry of Labour and Employment Trade Tests (Levels I, II &amp; III)</strong> — Computer Engineering, 2019</li>
+            <li><strong>Diploma in Computer Desktop Utilization and Desktop Publishing</strong> — Notion Computer Technology, Kaduna, 2017</li>
+            <li><strong>Federal Ministry of Labour and Employment Trade Tests (Levels II &amp; III)</strong> — Electrical Installation and Domestic Works, 2016</li>
+            <li><strong>Federal Ministry of Labour and Employment Trade Test (Level III)</strong> — Electrical Installation and Domestic Works, 2013</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container contact-box">
+      <h2 class="section-title">Get In Touch</h2>
+      <p>Available for roles and collaborations in Cybersecurity Operations, IT Infrastructure, Data/Simulation Analysis, and Engineering Support.</p>
+      <div class="contact-links">
+        <a href="mailto:Shedrackjeremiah9@gmail.com" class="btn btn-primary">&#9993; Shedrackjeremiah9@gmail.com</a>
+        <a href="tel:+2348104473308" class="btn btn-outline">&#128222; +234 810 447 3308</a>
+      </div>
+      <p class="location-note">Kaduna State, Nigeria</p>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Jeremiah Shedrack.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Set current copyright year automatically
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Mobile navigation toggle
+    const menuToggle = document.getElementById("menuToggle");
+    const navMenu = document.getElementById("navMenu");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+      menuToggle.setAttribute("aria-expanded", String(!isOpen));
+      menuToggle.setAttribute("aria-label", isOpen ? "Open navigation menu" : "Close navigation menu");
+      navMenu.classList.toggle("open", !isOpen);
+    });
+
+    // Close mobile menu when a link is clicked
+    navMenu.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navMenu.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation menu");
+      });
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
+        navMenu.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation menu");
+        menuToggle.focus();
+      }
+    });
+
+    // Interactive skill category filter
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const skillCards = document.querySelectorAll(".skill-card");
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterButtons.forEach((b) => {
+          b.classList.remove("active");
+          b.setAttribute("aria-pressed", "false");
+        });
+        btn.classList.add("active");
+        btn.setAttribute("aria-pressed", "true");
+
+        const filter = btn.getAttribute("data-filter");
+
+        skillCards.forEach((card) => {
+          const category = card.getAttribute("data-category");
+          card.hidden = filter !== "all" && category !== "all" && category !== filter;
+        });
+      });
+    });
+  </script>
+</body>
+</html>
